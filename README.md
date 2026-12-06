@@ -4,10 +4,10 @@
 
 I'm a passionate software engineer and student interested in learning more about the intersection between creativity, technology, and games to build impactful digital experiences.
 
-* 🎓 Second-year Computer Science & Game Development student at Northeastern University
-* 💼 Working as a Teaching Fellow at **[CodePath](https://codepath.org)**
-* 👩🏻‍💻 Incoming Software Engineer Co-op at **[Insulet](https://insulet.com)**
-* 🕹️ Currently designing and working on a Pokemon game
+* 🎓 Third-year Computer Science & Game Development student at Northeastern University
+* 👩🏻‍💻 Working as a Software Engineer Co-op at **[Insulet](https://insulet.com)**
+* 🕹️ Currently designing and working on a Pokemon fangame
+* 💼 Open to any potential co-op and internship opportunities!
 
 ---
 
